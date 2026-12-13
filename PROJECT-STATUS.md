@@ -1,12 +1,10 @@
 # Project Status
 
-Last updated: 2026-09-12
+Last updated: 2026-12-13
 
 ## Current state
 
-The platform-neutral Creative Provenance Workflow and its collective starter materials are complete and proposed in draft pull request [#1](https://github.com/ibloud/narrative-provenance/pull/1).
-
-The work is committed on branch `codex/collective-workflow`. It has not yet been merged into `main`, so the current public plugin release remains unchanged.
+The platform-neutral Creative Provenance Workflow and its collective starter materials were proposed in pull request [#1](https://github.com/ibloud/narrative-provenance/pull/1), which GitHub records as merged on 2026-09-13. The work is part of `main`.
 
 ## What is preserved
 
@@ -41,7 +39,7 @@ The work is committed on branch `codex/collective-workflow`. It has not yet been
 - Git whitespace validation passed.
 - No plugin runtime behavior or provenance metadata schema was changed.
 
-## Next action
+## Historical next action
 
-Review draft pull request [#1](https://github.com/ibloud/narrative-provenance/pull/1). When the language and structure are satisfactory, mark it ready and merge it into `main`.
+The 2026-09-12 status snapshot recommended reviewing draft pull request [#1](https://github.com/ibloud/narrative-provenance/pull/1), marking it ready, and merging it into `main`. That action is complete: GitHub records the pull request as merged on 2026-09-13. No current next action is recorded here.
 
