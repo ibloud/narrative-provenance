@@ -20,7 +20,7 @@ Narrative Provenance is a privacy-first Obsidian plugin for recording what a not
 
 It is also the first software implementation of the broader [Creative Provenance Workflow](WORKFLOW.md): a platform-neutral method for preserving dates and authorship, separating evidence from interpretation, connecting sources to a wider project ecosystem, and labeling uncertain or third-party claims.
 
-**[Visit the project website](https://ibloud.github.io/narrative-provenance/)** · [Read the workflow](WORKFLOW.md) · [Make the presentation your own](presentation/README.md) · [Join the collective](COLLECTIVE.md) · [View the current release](https://github.com/ibloud/narrative-provenance/releases/tag/0.1.2) · [Report an issue](https://github.com/ibloud/narrative-provenance/issues)
+**[Visit the project website](https://ceo.loptrlab.com/narrative-provenance/)** · [Read the workflow](WORKFLOW.md) · [Make the presentation your own](presentation/README.md) · [Join the collective](COLLECTIVE.md) · [View the current release](https://github.com/ibloud/narrative-provenance/releases/tag/0.1.2) · [Report an issue](https://github.com/ibloud/narrative-provenance/issues)
 
 It helps writers, researchers, archivists, journalists, and collaborative worldbuilders distinguish:
 
